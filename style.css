@@ -1,0 +1,124 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Arial', sans-serif;
+  background-color: #fef9f4;
+  color: #4b3832;
+  line-height: 1.6;
+}
+
+/* Navbar */
+.navbar {
+  background-color: #6f4e37;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+  flex-wrap: wrap; /* عشان الموبايل */
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.nav-list {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.nav-list a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.nav-buttons button {
+  margin-left: 10px;
+  padding: 7px 15px;
+  background-color: #d7ccc8;
+  border: none;
+  color: #4b3832;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+/* Header */
+.header {
+  background-color: #d7ccc8;
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.header h1 {
+  font-size: 40px;
+  margin-bottom: 10px;
+}
+
+.header p {
+  font-size: 18px;
+  margin-bottom: 20px;
+}
+
+.header-buttons button {
+  padding: 12px 25px;
+  margin: 8px;
+  background-color: #6f4e37;
+  color: white;
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+/* About Section */
+.about {
+  display: flex;
+  align-items: center;
+  padding: 40px 20px;
+  gap: 20px;
+  flex-wrap: wrap; /* عشان الموبايل */
+}
+
+.about img {
+  width: 250px;
+  max-width: 100%;
+  border-radius: 8px;
+}
+
+.about p {
+  font-size: 18px;
+  flex: 1;
+}
+
+/* Footer */
+.footer {
+  background-color: #6f4e37;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  margin-top: 30px;
+}
+
+/* Responsive for mobile */
+@media (max-width: 768px) {
+  .nav-list {
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 10px;
+  }
+
+  .about {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .header h1 {
+    font-size: 28px;
+  }
+}
